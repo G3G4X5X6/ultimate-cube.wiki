@@ -1,6 +1,3 @@
-# Change log
-
-
 ## 2021-08-28
 ### ultimateshell_v0.1.1-alpha
 
