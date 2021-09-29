@@ -5,3 +5,21 @@
 1. 工具分类
 1. 配置启动命令（必须）
 1. 在 `tools` 目录下一个子目录为一个工具
+
+```json
+[
+	{
+		"name": "Godzilla",
+		"class": "security", 
+		"platform": "Windows", 
+		"start": "java -jar C:\Users\Security\.ultimateshell\tools\Godzilla\Godzilla.jar"
+	}, 
+	{
+		"name": "Behinder",
+		"class": "security", 
+		"platform": "Windows", 
+		"start": "java -jar C:\Users\Security\.ultimateshell\tools\Behinder_v3.0_Beta_11.t00ls\Behinder.jar"
+	}
+]
+
+```
