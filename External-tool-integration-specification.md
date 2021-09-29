@@ -1,0 +1,1 @@
+> 外部工具统一放置在 `ultimateshell` 工作目录中的 `tools` 当中
