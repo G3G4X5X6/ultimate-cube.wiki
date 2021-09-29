@@ -12,13 +12,13 @@
 		"name": "Godzilla",
 		"class": "security", 
 		"platform": "Windows", 
-		"start": "java -jar C:\Users\Security\.ultimateshell\tools\Godzilla\Godzilla.jar"
+		"start": "java -jar C:\\Users\Security\\.ultimateshell\\tools\\Godzilla\\Godzilla.jar"
 	}, 
 	{
 		"name": "Behinder",
 		"class": "security", 
 		"platform": "Windows", 
-		"start": "java -jar C:\Users\Security\.ultimateshell\tools\Behinder_v3.0_Beta_11.t00ls\Behinder.jar"
+		"start": "java -jar C:\\Users\Security\\.ultimateshell\\tools\\Behinder_v3.0_Beta_11.t00ls\\Behinder.jar"
 	}
 ]
 
