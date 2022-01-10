@@ -7,6 +7,11 @@
 1. 在 `tools` 目录下一个子目录为一个工具
 1. 工具路径不能存在空格
 
+### 内置变量
+1. `{BasePath}`: 运行时替换为 `workspace + "/tools/external_tools"`
+
+
+
 
 ### 示例
 > TODO 添加工具工作目录字段
