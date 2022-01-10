@@ -19,15 +19,17 @@
 [
 	{
 		"name": "Godzilla",
-		"class": "security", 
+		"category": "security", 
 		"platform": "Windows", 
-		"start": "java -jar C:\\Users\\Security\\.ultimateshell\\tools\\Godzilla\\Godzilla.jar"
+		"workdir": "%BasePath%/Godzilla/",
+		"start": "java -jar %BasePath%/Godzilla/Godzilla.jar"
 	}, 
 	{
 		"name": "Behinder",
-		"class": "security", 
+		"category": "lucky", 
 		"platform": "Windows", 
-		"start": "java -jar C:\\Users\\Security\\.ultimateshell\\tools\\Behinder_v3.0_Beta_11.t00ls\\Behinder.jar"
+		"workdir": "%BasePath%/Behinder_v3.0_Beta_9_fixed/",
+		"start": "java -jar %BasePath%/Behinder_v3.0_Beta_9_fixed/Behinder.jar"
 	}
 ]
 
