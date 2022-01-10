@@ -8,7 +8,7 @@
 1. 工具路径不能存在空格
 
 ### 内置变量
-1. `%BasePath%`: 运行时替换为 `workspace + "/tools/external_tools"`
+1. `%BasePath%`: 运行时替换为 `ConfigUtil.getWorkPath() + "/tools/external_tools"`
 
 
 
