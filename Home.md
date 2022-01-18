@@ -2,7 +2,7 @@
 ![GitHub Repo stars](https://img.shields.io/github/stars/g3g4x5x6/ultimateshell?style=social)
 ![GitHub watchers](https://img.shields.io/github/watchers/g3g4x5x6/ultimateshell?style=social)
 
-# Welcome to the Ultimateshell Wiki!
+# Welcome to the Ultimateshell Wiki
 
 ## Basic
 
