@@ -2,7 +2,8 @@
 ![GitHub Repo stars](https://img.shields.io/github/stars/g3g4x5x6/ultimateshell?style=social)
 ![GitHub watchers](https://img.shields.io/github/watchers/g3g4x5x6/ultimateshell?style=social)
 
-## TODO 
-- [ ] SSH 公钥登录
+## TODO 下一个版本
+- [ ] 新增 SSH 公钥登录
 - [ ] 移除 sqlite 数据库
 - [ ] 优化配置文件保存后的格式
+- [ ] 专注模式
