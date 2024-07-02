@@ -9,6 +9,7 @@
 
 ### 内置变量
 1. `%BasePath%`: 运行时替换为 `ConfigUtil.getWorkPath() + "/tools/external_tools"`
+2. `%InstallPath%`: 运行时替换为 `AppConfig.getInstallPath()`
 
 
 
